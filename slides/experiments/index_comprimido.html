@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shock Hemorrágico - Presentación Comprimida 10 min</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+
+<body>
+  <div class="instructions">Usa las flechas ← → o la rueda para navegar</div>
+  <div class="slide-container">
+
+    <!-- DIAPOSITIVA 1: PORTADA -->
+    <div class="slide slide-portada">
+      <div class="logo-header"><span class="logo-icesi-text">icesi</span></div>
+      <div class="content">
+        <h1>SHOCK<br>HEMORRÁGICO</h1>
+        <div class="subtitle">
+          Predicción de shock hemorrágico en pacientes sometidos a cirugía mayor no cardiaca mediante modelos de
+          inteligencia artificial
+        </div>
+      </div>
+      <div class="footer-info">
+        <p><strong>Tutor:</strong> Ángela Villota Gómez</p>
+        <p><strong>Estudiantes:</strong> Cristian Botina, Juan Marín, Óscar Gómez</p>
+        <p><strong>Fundación Valle del Lili</strong> — Universidad Icesi, 2026</p>
+      </div>
+      <div class="page-number">1</div>
+    </div>
+
+    <!-- DIAPOSITIVA 2: EXORDIO - GANCHO + PROBLEMA + IMPORTANCIA -->
+    <div class="slide slide-content">
+      <h2>¿POR QUÉ ESTO IMPORTA?</h2>
+      <p class="subtitle-section">El problema y la urgencia clínica</p>
+
+      <div class="focus-grid">
+        <div class="focus-card">
+          <p>1 de cada 3 pacientes en cirugía mayor puede morir por shock hemorrágico si no se detecta a tiempo</p>
+        </div>
+        <div class="focus-card">
+          <p>Detección tardía por dependencia de experiencia humana, protocolos reactivos y variabilidad clínica</p>
+        </div>
+        <div class="focus-card">
+          <p>30-40% de mortalidad postoperatoria evitable + complicaciones (falla multiorgánica, insuficiencia renal)
+          </p>
+        </div>
+      </div>
+
+      <div class="conclusions-box">
+        <h3>Nuestra Tesis</h3>
+        <p>Desarrollamos un modelo de <strong>inteligencia artificial</strong> para detectar tempranamente el riesgo de
+          shock hemorrágico, integrando datos preoperatorios e intraoperatorios.</p>
+      </div>
+      <div class="page-number">2</div>
+    </div>
+
+    <!-- DIAPOSITIVA 3: NARRATIO - OBJETIVO GENERAL + ENFOQUE -->
+    <div class="slide slide-content">
+      <h2>¿QUÉ PROPONE EL PROYECTO?</h2>
+      <p class="subtitle-section">Objetivo, metodología y enfoque riguroso</p>
+
+      <div class="column">
+        <h3>Objetivo General</h3>
+        <p>Construir un modelo de Machine Learning que prediga tempranamente el riesgo de shock hemorrágico en cirugías
+          mayores no cardiacas.</p>
+      </div>
+
+      <div class="column">
+        <h3>Objetivos Específicos</h3>
+        <ul style="font-size: 16px;">
+          <li>Construir dataset estructurado desde FVL</li>
+          <li>Identificar variables clínicas relevantes</li>
+          <li>Entrenar modelos ML con múltiples algoritmos</li>
+          <li>Evaluar con métricas clínicas (AUC-ROC, Sensibilidad)</li>
+        </ul>
+      </div>
+
+      <div class="conclusions-box">
+        <h3>Rigor Científico</h3>
+        <p><strong>CRISP-DM</strong> (modelos predictivos médicos) para
+          garantizar reproducibilidad, escalabilidad y transferibilidad.</p>
+      </div>
+      <div class="page-number">3</div>
+    </div>
+
+    <!-- DIAPOSITIVA 4 (NUEVA): ESTADO DEL ARTE -->
+    <div class="slide slide-content">
+      <h2>ESTADO DEL ARTE</h2>
+      <p class="subtitle-section">¿Qué saben los expertos?</p>
+
+      <div class="image-grid">
+        <div class="image-card">
+          <img src="../../sda.png" alt="Estado del arte" />
+        </div>
+        <div style="display: flex; align-items: center;">
+          <p style="font-size: 18px; line-height: 1.8; color: #333;">
+            El shock hemorrágico es un evento agudo. Como indica Moll et al., los modelos que funcionan integran datos
+            multimodales y signos vitales continuos.
+          </p>
+        </div>
+      </div>
+      <div class="page-number">4</div>
+    </div>
+
+    <!-- DIAPOSITIVA 5: NARRATIO - ¿CÓMO SE ABORDÓ? -->
+    <div class="slide slide-content">
+      <h2>¿CÓMO SE ABORDÓ EL PROBLEMA?</h2>
+      <p class="subtitle-section">Dataset, limpieza y validación clínica</p>
+
+      <div class="two-columns">
+        <div class="column">
+          <h3>Dataset</h3>
+          <p>Variables preoperatorias (edad, comorbilidades, hemoglobina) + quirúrgicas del registro FVL.</p>
+          <p><strong>Limitación:</strong> Variables estáticas.</p>
+        </div>
+        <div class="column">
+          <h3>Proceso Riguroso</h3>
+          <ul style="font-size: 16px;">
+            <li>Limpieza y normalización</li>
+            <li>Datos faltantes</li>
+            <li>Cross-validation estratificada</li>
+            <li>Métricas: AUC-ROC, Sensibilidad</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="conclusions-box">
+        <h3>Iteración Continua</h3>
+        <p>4 experimentos mejorando arquitectura vs. baseline.</p>
+      </div>
+      <div class="page-number">5</div>
+    </div>
+
+    <!-- DIAPOSITIVA 6: NARRATIO - TECNOLOGÍA Y ARQUITECTURA -->
+    <div class="slide slide-content">
+      <h2>¿QUÉ TECNOLOGÍA Y ARQUITECTURA?</h2>
+      <p class="subtitle-section">Framework modular y escalable</p>
+
+      <div class="image-grid">
+        <div class="image-card">
+          <h4>Pipeline del Proyecto</h4>
+          <img src="../../width_800.png" alt="pipeline" />
+        </div>
+        <div>
+          <div class="column" style="margin-top: 0;">
+            <h3>Arquitectura Modular</h3>
+            <ul>
+              <li>Sistema escalable sin rediseño completo</li>
+              <li>Permite agregar variables y algoritmos fácilmente</li>
+              <li>Código versionado y reproducible</li>
+              <li>Metodología transferible para próximos desarrollos</li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>Múltiples Algoritmos</h3>
+            <ul>
+              <li><strong>Tree-based:</strong> XGBoost, Decision Tree</li>
+              <li><strong>Gradient Boosting:</strong> CatBoost</li>
+              <li><strong>Evaluación:</strong> Comparativa rigurosa de todos</li>
+              <li><strong>Enfasis:</strong> Recall 86.5% > Precisión</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="conclusions-box">
+        <h3>Pipeline Reproducible</h3>
+        <p>Experimentos documentados, versión controlada, y arquitectura lista para <strong>integrar datos temporales y
+            modelos dinámicos (LSTM, Transformers)</strong> en el futuro.</p>
+      </div>
+      <div class="page-number">6</div>
+    </div>
+
+    <!-- DIAPOSITIVA 7: NARRATIO - ESTRATEGIA EXPERIMENTAL -->
+    <div class="slide slide-content">
+      <h2>ESTRATEGIA EXPERIMENTAL</h2>
+      <p class="subtitle-section">¿Cómo mejoramos iterativamente?</p>
+
+      <div class="focus-grid">
+        <div class="focus-card">
+          <h3>Fase 1: Baseline</h3>
+          <p>7 algoritmos competidores en igualdad de condiciones. Establecemos línea base: CatBoost con <strong>AUC
+              0.6153</strong></p>
+        </div>
+        <div class="focus-card">
+          <h3>Fase 2: Features</h3>
+          <p>Ingeniería de variables: interacciones, transformaciones, nuevas derivadas. Explotamos información latente.
+          </p>
+        </div>
+        <div class="focus-card">
+          <h3>Fase 3: Pruning</h3>
+          <p>Eliminamos variables redundantes/ruidosas. Seleccionamos champion: <strong>XGBoost emerge como
+              mejor</strong></p>
+        </div>
+      </div>
+
+      <div class="conclusions-box">
+        <h3>Fase 4: Optimización & Resultado</h3>
+        <p><strong>Hyperparameter tuning:</strong> Optuna search + ajuste de threshold. XGBoost alcanza <strong>AUC
+            0.6391
+            (+2.38%)</strong>. Decision Tree mejora de 0.556 a 0.623 (+6.67%), manteniendo interpretabilidad clínica.
+        </p>
+      </div>
+      <div class="page-number">7</div>
+    </div>
+
+    <!-- DIAPOSITIVA 8: DEMOSTRATIO - AVANCES LOGRADOS -->
+    <div class="slide slide-content">
+      <h2>AVANCES LOGRADOS</h2>
+      <p class="subtitle-section">Resultados actuales y comparativa de desempeño</p>
+
+      <div class="metrics-highlight">
+        <div class="metric-box" style="background: #ffe6e6; border-left: 6px solid #d32f2f;">
+          <div class="metric-value" style="color: #d32f2f;">0.6153</div>
+          <div class="metric-label">Mejor Exp1<br />(CatBoost)</div>
+        </div>
+        <div class="metric-box" style="background: #e8f5e9; border-left: 6px solid #00c853;">
+          <div class="metric-value" style="color: #00c853;">0.6391</div>
+          <div class="metric-label">Mejor Exp5<br />(XGBoost)</div>
+        </div>
+        <div class="metric-box" style="background: #e8f5e9; border-left: 6px solid #00c853;">
+          <div class="metric-value" style="color: #00c853;">+2.38%</div>
+          <div class="metric-label">Mejora<br />Baseline</div>
+        </div>
+        <div class="metric-box" style="background: #e8f5e9; border-left: 6px solid #00c853;">
+          <div class="metric-value" style="color: #00c853;">86.5%</div>
+          <div class="metric-label">Recall<br />(Detectar)</div>
+        </div>
+      </div>
+
+      <div class="two-columns">
+        <div class="column">
+          <h3>Decision Tree: Evolución Importante</h3>
+          <p>Mejoró de <span
+              style="background: #ffe6e6; padding: 2px 6px; color: #d32f2f; font-weight: bold;">0.5560</span> a <span
+              style="background: #e8f5e9; padding: 2px 6px; color: #00c853; font-weight: bold;">0.6227</span> en AUC-ROC
+            (+6.67%), manteniendo interpretabilidad clínica para soporte médico en tiempo real.</p>
+        </div>
+        <div class="column">
+          <h3>Estado Actual</h3>
+          <p>Arquitectura robusta completada. Recall 86.5% cumple prioridad clínica (detectar máximos casos en riesgo).
+          </p>
+          <p><strong>Limitación:</strong> Dataset estático insuficiente para predicción clínicamente robusta.</p>
+        </div>
+      </div>
+      <div class="page-number">8</div>
+    </div>
+
+    <!-- DIAPOSITIVA 9: DEMOSTRATIO - CONCLUSIONES -->
+    <div class="slide slide-content">
+      <h2>CONCLUSIONES</h2>
+      <p class="subtitle-section">Limitaciones honestas y valor real de la infraestructura</p>
+
+      <div class="two-columns">
+        <div class="column">
+          <h3>Limitación Honesta</h3>
+          <ul>
+            <li><strong>Dataset actual:</strong> Solo variables estáticas preoperatorias</li>
+            <li><strong>AUC-ROC 0.639:</strong> Desempeño moderado, no clínicamente robusto aún</li>
+            <li><strong>Faltante crítico:</strong> Datos temporales continuos (signos vitales en tiempo real: FC, PA,
+              SpO2)</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Lo Que SÍ Logramos</h3>
+          <ul>
+            <li><strong>Arquitectura rigurosa:</strong> Framework parametrizable, 7 algoritmos, 4 fases</li>
+            <li><strong>Metodologías validadas:</strong> CRISP-DM + TRIPOD aseguran rigor científico</li>
+            <li><strong>Escalabilidad garantizada:</strong> Modular, lista para nuevas variables y modelos</li>
+            <li><strong>Base fundamental:</strong> Infraestructura sólida para futuro</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="conclusions-box">
+        <h3>En Síntesis</h3>
+        <p><strong>No logramos un sistema operacional aún</strong>, pero construimos la <strong>arquitectura robusta y
+            metodología rigurosa</strong> que permitirá lograrlo cuando se cuente con datos temporales continuos. Este
+          es un <strong>proyecto de infraestructura</strong> que sienta bases sólidas.</p>
+      </div>
+      <div class="page-number">9</div>
+    </div>
+
+    <!-- DIAPOSITIVA 10: EPÍLOGO - FUTURO E IMPACTO -->
+    <div class="slide slide-content">
+      <h2>TRABAJO FUTURO Y VALOR REAL</h2>
+      <p class="subtitle-section">Camino a predicción clínicamente robusta</p>
+
+      <div class="column" style="margin-bottom: 20px;">
+        <h3>Requisitos para Robustez</h3>
+        <ul style="font-size: 16px;">
+          <li><strong>Series temporales:</strong> FC, PA, SpO2 en tiempo real</li>
+          <li><strong>Modelos dinámicos:</strong> LSTM, Transformers</li>
+          <li><strong>Dataset ampliado:</strong> &gt;5000 casos</li>
+        </ul>
+      </div>
+
+      <div class="conclusions-box" style="background: var(--icesi-green); color: white; border-left-color: white;">
+        <h3 style="color: white;">Valor Real de Este Proyecto</h3>
+        <p style="color: white;">Construimos la <strong>infraestructura robusta y metodología rigurosa</strong> para
+          futuros desarrollos exitosos que puedan salvar vidas.</p>
+      </div>
+      <div class="page-number">10</div>
+    </div>
+
+  </div>
+
+  <div class="navigation" id="navigation"></div>
+  <script src="./assets/presentation_comprimido.js"></script>
+</body>
+
+</html>
